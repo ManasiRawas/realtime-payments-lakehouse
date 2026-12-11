@@ -37,7 +37,21 @@ CI then asserts the results and publishes the gold tables to the dashboard.
 State is kept per card with an event-time timeout, so it stays small however long the stream runs.
 The simulator writes a hidden ground-truth label on each event; the detection logic never reads it. CI uses those labels to **score every rule's precision and recall** and fails the build if either drops below 0.6.
 
-Local result on 20,000 events: card testing 1.00 precision / 1.00 recall · impossible travel 1.00 / 1.00 · high-risk spend 0.79 / 1.00. (CI publishes the scores from each Kafka run in `snapshot/run_summary.json`.)
+**Latest CI run: 40,000 events through a real Kafka broker**
+
+| Rule | Alerts | Precision | Recall |
+|---|---|---|---|
+| Card testing | 143 | **1.00** | **1.00** |
+| Impossible travel | 183 | **1.00** | **1.00** |
+| High-risk spend | 117 | 0.78 | 0.92 |
+
+Pipeline checks from the same run:
+- 39,838 messages reached bronze and 162 malformed ones were quarantined.
+- 39,082 rows landed in silver with **0 duplicates**; 145 rows were flagged by data-quality checks.
+- The merchant CDC MERGE moved high-risk merchants from 166 to 155, and the change is visible through time travel.
+- Gold produced 10,110 one-minute metric windows.
+
+Each run writes these numbers to `snapshot/run_summary.json`.
 
 ## Architecture
 
