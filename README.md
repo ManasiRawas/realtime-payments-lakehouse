@@ -3,7 +3,7 @@
 **Kafka → Spark Structured Streaming → Delta Lake (medallion) → stateful fraud detection → Terraform on AWS**
 
 [![ci](https://github.com/ManasiRawas/realtime-payments-lakehouse/actions/workflows/ci.yml/badge.svg)](https://github.com/ManasiRawas/realtime-payments-lakehouse/actions/workflows/ci.yml)
-· **Live dashboard:** _link added after deploy_
+· **Live dashboard:** https://paystream-lakehouse.streamlit.app
 
 A streaming data platform for card payments. It ingests authorisation events from Kafka and lands them in Delta Lake.
 On the way through it handles the problems that real streams have: late events, duplicate deliveries, malformed messages and changing reference data.
