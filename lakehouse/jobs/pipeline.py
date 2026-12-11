@@ -22,7 +22,7 @@ from pyspark.sql import functions as F
 
 from lakehouse.config import SETTINGS as S
 from lakehouse.config import spark_session
-from lakehouse.fraud import high_risk_spend, stateful_alerts
+from lakehouse.fraud import ALERT_SCHEMA, high_risk_spend, stateful_alerts
 from lakehouse.transforms import MERCHANT_SCHEMA, minute_metrics, parse_kafka, split_valid, to_silver
 
 
@@ -48,6 +48,10 @@ def _write(df: DataFrame, table: str, name: str, available_now: bool, mode: str 
 def bootstrap(spark: SparkSession) -> None:
     from delta.tables import DeltaTable
 
+    # gold/fraud_alerts has two concurrent writers; create it up front so they never race to create the table
+    alerts = S.table("gold", "fraud_alerts")
+    if not DeltaTable.isDeltaTable(spark, alerts):
+        spark.createDataFrame([], f"{ALERT_SCHEMA}, detected_at timestamp").write.format("delta").save(alerts)
     path = S.table("silver", "merchants")
     if DeltaTable.isDeltaTable(spark, path):
         return
