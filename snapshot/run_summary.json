@@ -1,0 +1,39 @@
+{
+  "checks": {
+    "bronze_rows": 39838,
+    "quarantined": 162,
+    "silver_rows": 39082,
+    "silver_unique_event_ids": 39082,
+    "silver_duplicates": 0,
+    "dq_failed_rows": 145,
+    "merchant_table_versions": 2,
+    "merchant_merges": 1,
+    "high_risk_merchants_v0": 166,
+    "high_risk_merchants_now": 155,
+    "gold_metric_windows": 10110,
+    "fraud_alerts": 443
+  },
+  "rules": [
+    {
+      "rule": "CARD_TESTING",
+      "alerts": 143,
+      "precision": 1.0,
+      "recall": 1.0,
+      "fraud_cards": 141
+    },
+    {
+      "rule": "IMPOSSIBLE_TRAVEL",
+      "alerts": 183,
+      "precision": 1.0,
+      "recall": 1.0,
+      "fraud_cards": 119
+    },
+    {
+      "rule": "HIGH_RISK_SPEND",
+      "alerts": 117,
+      "precision": 0.778,
+      "recall": 0.919,
+      "fraud_cards": 99
+    }
+  ]
+}
