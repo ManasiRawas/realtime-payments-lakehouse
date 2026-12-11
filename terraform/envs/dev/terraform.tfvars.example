@@ -1,0 +1,4 @@
+region       = "eu-west-2"
+environment  = "dev"
+enable_msk   = false
+budget_email = "you@example.com"

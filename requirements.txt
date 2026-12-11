@@ -1,0 +1,7 @@
+# pipeline (Spark jobs + producer). pandas/pyarrow pinned: PySpark 4.0's applyInPandasWithState is not yet compatible with pandas 3
+pyspark==4.0.1
+delta-spark==4.0.0
+pandas==2.2.3
+pyarrow==18.1.0
+numpy==2.2.6
+confluent-kafka==2.12.2

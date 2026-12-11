@@ -1,0 +1,401 @@
+merchant_id,merchant_name,category,mcc,risk_tier,country,typical_ticket_usd
+M1000,Urban Jewellery 0,Jewellery,5944,high,BR,900
+M1001,Nova Jewellery 1,Jewellery,5944,high,DE,900
+M1002,Nova Electronics 2,Electronics,5732,high,US,280
+M1003,Swift Jewellery 3,Jewellery,5944,high,IN,900
+M1004,Swift Restaurants 4,Restaurants,5812,low,DE,35
+M1005,Golden Restaurants 5,Restaurants,5812,low,DE,35
+M1006,Urban Grocery 6,Grocery,5411,low,IN,45
+M1007,Nova Jewellery 7,Jewellery,5944,high,IN,900
+M1008,Nova Fuel 8,Fuel,5541,low,IN,55
+M1009,Swift Restaurants 9,Restaurants,5812,low,US,35
+M1010,Urban Electronics 10,Electronics,5732,high,IN,280
+M1011,Swift Digital 11,Digital goods,5815,high,DE,15
+M1012,Prime Pharmacy 12,Pharmacy,5912,low,US,30
+M1013,Blue Jewellery 13,Jewellery,5944,high,US,900
+M1014,Urban Jewellery 14,Jewellery,5944,high,IN,900
+M1015,Blue Pharmacy 15,Pharmacy,5912,low,NL,30
+M1016,Swift Travel 16,Travel,4722,medium,GB,600
+M1017,Blue Pharmacy 17,Pharmacy,5912,low,US,30
+M1018,Urban Gaming 18,Gaming,7995,high,FR,60
+M1019,Urban Restaurants 19,Restaurants,5812,low,BR,35
+M1020,Golden Restaurants 20,Restaurants,5812,low,NL,35
+M1021,Blue Grocery 21,Grocery,5411,low,US,45
+M1022,Golden Jewellery 22,Jewellery,5944,high,GB,900
+M1023,Nova Fashion 23,Fashion,5651,medium,GB,90
+M1024,Prime Electronics 24,Electronics,5732,high,FR,280
+M1025,Prime Digital 25,Digital goods,5815,high,US,15
+M1026,Blue Grocery 26,Grocery,5411,low,NL,45
+M1027,Blue Fuel 27,Fuel,5541,low,US,55
+M1028,Urban Grocery 28,Grocery,5411,low,US,45
+M1029,Swift Fuel 29,Fuel,5541,low,IN,55
+M1030,Golden Jewellery 30,Jewellery,5944,high,DE,900
+M1031,Urban Fuel 31,Fuel,5541,low,GB,55
+M1032,Swift Restaurants 32,Restaurants,5812,low,GB,35
+M1033,Nova Grocery 33,Grocery,5411,low,US,45
+M1034,Blue Travel 34,Travel,4722,medium,NL,600
+M1035,Nova Electronics 35,Electronics,5732,high,US,280
+M1036,Swift Gaming 36,Gaming,7995,high,US,60
+M1037,Blue Electronics 37,Electronics,5732,high,DE,280
+M1038,Prime Gaming 38,Gaming,7995,high,GB,60
+M1039,Blue Fashion 39,Fashion,5651,medium,US,90
+M1040,Swift Electronics 40,Electronics,5732,high,IN,280
+M1041,Prime Grocery 41,Grocery,5411,low,IN,45
+M1042,Nova Gaming 42,Gaming,7995,high,DE,60
+M1043,Swift Jewellery 43,Jewellery,5944,high,SG,900
+M1044,Swift Fashion 44,Fashion,5651,medium,US,90
+M1045,Nova Travel 45,Travel,4722,medium,AE,600
+M1046,Swift Electronics 46,Electronics,5732,high,FR,280
+M1047,Urban Pharmacy 47,Pharmacy,5912,low,US,30
+M1048,Urban Jewellery 48,Jewellery,5944,high,IN,900
+M1049,Blue Grocery 49,Grocery,5411,low,US,45
+M1050,Swift Pharmacy 50,Pharmacy,5912,low,NL,30
+M1051,Nova Fashion 51,Fashion,5651,medium,US,90
+M1052,Swift Jewellery 52,Jewellery,5944,high,US,900
+M1053,Urban Restaurants 53,Restaurants,5812,low,US,35
+M1054,Nova Pharmacy 54,Pharmacy,5912,low,IN,30
+M1055,Swift Gaming 55,Gaming,7995,high,US,60
+M1056,Blue Electronics 56,Electronics,5732,high,FR,280
+M1057,Swift Travel 57,Travel,4722,medium,GB,600
+M1058,Prime Grocery 58,Grocery,5411,low,US,45
+M1059,Swift Digital 59,Digital goods,5815,high,DE,15
+M1060,Urban Restaurants 60,Restaurants,5812,low,GB,35
+M1061,Golden Digital 61,Digital goods,5815,high,IN,15
+M1062,Swift Pharmacy 62,Pharmacy,5912,low,IN,30
+M1063,Blue Gaming 63,Gaming,7995,high,US,60
+M1064,Golden Jewellery 64,Jewellery,5944,high,AE,900
+M1065,Blue Travel 65,Travel,4722,medium,NL,600
+M1066,Urban Gaming 66,Gaming,7995,high,IN,60
+M1067,Prime Restaurants 67,Restaurants,5812,low,FR,35
+M1068,Blue Fuel 68,Fuel,5541,low,NL,55
+M1069,Golden Jewellery 69,Jewellery,5944,high,DE,900
+M1070,Golden Grocery 70,Grocery,5411,low,AE,45
+M1071,Prime Fuel 71,Fuel,5541,low,SG,55
+M1072,Urban Digital 72,Digital goods,5815,high,US,15
+M1073,Urban Restaurants 73,Restaurants,5812,low,BR,35
+M1074,Nova Grocery 74,Grocery,5411,low,BR,45
+M1075,Urban Grocery 75,Grocery,5411,low,IN,45
+M1076,Nova Fashion 76,Fashion,5651,medium,IN,90
+M1077,Golden Restaurants 77,Restaurants,5812,low,US,35
+M1078,Urban Restaurants 78,Restaurants,5812,low,NL,35
+M1079,Golden Digital 79,Digital goods,5815,high,GB,15
+M1080,Urban Gaming 80,Gaming,7995,high,DE,60
+M1081,Nova Pharmacy 81,Pharmacy,5912,low,US,30
+M1082,Blue Grocery 82,Grocery,5411,low,GB,45
+M1083,Golden Jewellery 83,Jewellery,5944,high,US,900
+M1084,Nova Restaurants 84,Restaurants,5812,low,DE,35
+M1085,Blue Jewellery 85,Jewellery,5944,high,US,900
+M1086,Golden Digital 86,Digital goods,5815,high,GB,15
+M1087,Swift Gaming 87,Gaming,7995,high,US,60
+M1088,Urban Digital 88,Digital goods,5815,high,IN,15
+M1089,Prime Jewellery 89,Jewellery,5944,high,BR,900
+M1090,Swift Fashion 90,Fashion,5651,medium,IN,90
+M1091,Swift Fashion 91,Fashion,5651,medium,SG,90
+M1092,Nova Electronics 92,Electronics,5732,high,GB,280
+M1093,Swift Digital 93,Digital goods,5815,high,US,15
+M1094,Blue Jewellery 94,Jewellery,5944,high,GB,900
+M1095,Prime Restaurants 95,Restaurants,5812,low,NL,35
+M1096,Urban Fuel 96,Fuel,5541,low,US,55
+M1097,Urban Travel 97,Travel,4722,medium,AE,600
+M1098,Urban Fashion 98,Fashion,5651,medium,IN,90
+M1099,Nova Digital 99,Digital goods,5815,high,FR,15
+M1100,Blue Jewellery 100,Jewellery,5944,high,GB,900
+M1101,Blue Travel 101,Travel,4722,medium,BR,600
+M1102,Prime Travel 102,Travel,4722,medium,IN,600
+M1103,Swift Gaming 103,Gaming,7995,high,US,60
+M1104,Blue Fashion 104,Fashion,5651,medium,DE,90
+M1105,Swift Travel 105,Travel,4722,medium,US,600
+M1106,Blue Grocery 106,Grocery,5411,low,NL,45
+M1107,Nova Jewellery 107,Jewellery,5944,high,US,900
+M1108,Golden Digital 108,Digital goods,5815,high,NL,15
+M1109,Urban Electronics 109,Electronics,5732,high,US,280
+M1110,Blue Travel 110,Travel,4722,medium,US,600
+M1111,Blue Jewellery 111,Jewellery,5944,high,DE,900
+M1112,Prime Fuel 112,Fuel,5541,low,US,55
+M1113,Nova Pharmacy 113,Pharmacy,5912,low,IN,30
+M1114,Swift Pharmacy 114,Pharmacy,5912,low,IN,30
+M1115,Golden Fashion 115,Fashion,5651,medium,BR,90
+M1116,Golden Electronics 116,Electronics,5732,high,US,280
+M1117,Urban Fashion 117,Fashion,5651,medium,US,90
+M1118,Blue Electronics 118,Electronics,5732,high,IN,280
+M1119,Golden Fashion 119,Fashion,5651,medium,DE,90
+M1120,Prime Pharmacy 120,Pharmacy,5912,low,SG,30
+M1121,Swift Jewellery 121,Jewellery,5944,high,GB,900
+M1122,Golden Restaurants 122,Restaurants,5812,low,FR,35
+M1123,Urban Restaurants 123,Restaurants,5812,low,US,35
+M1124,Nova Restaurants 124,Restaurants,5812,low,NL,35
+M1125,Golden Digital 125,Digital goods,5815,high,US,15
+M1126,Blue Grocery 126,Grocery,5411,low,GB,45
+M1127,Nova Grocery 127,Grocery,5411,low,DE,45
+M1128,Urban Fashion 128,Fashion,5651,medium,FR,90
+M1129,Blue Grocery 129,Grocery,5411,low,US,45
+M1130,Swift Fashion 130,Fashion,5651,medium,SG,90
+M1131,Swift Pharmacy 131,Pharmacy,5912,low,GB,30
+M1132,Nova Jewellery 132,Jewellery,5944,high,US,900
+M1133,Golden Pharmacy 133,Pharmacy,5912,low,SG,30
+M1134,Urban Jewellery 134,Jewellery,5944,high,NL,900
+M1135,Blue Gaming 135,Gaming,7995,high,NL,60
+M1136,Nova Electronics 136,Electronics,5732,high,GB,280
+M1137,Nova Travel 137,Travel,4722,medium,SG,600
+M1138,Nova Fuel 138,Fuel,5541,low,DE,55
+M1139,Urban Travel 139,Travel,4722,medium,GB,600
+M1140,Swift Gaming 140,Gaming,7995,high,US,60
+M1141,Nova Pharmacy 141,Pharmacy,5912,low,DE,30
+M1142,Nova Jewellery 142,Jewellery,5944,high,US,900
+M1143,Nova Restaurants 143,Restaurants,5812,low,DE,35
+M1144,Blue Fashion 144,Fashion,5651,medium,US,90
+M1145,Nova Pharmacy 145,Pharmacy,5912,low,AE,30
+M1146,Blue Gaming 146,Gaming,7995,high,US,60
+M1147,Nova Fuel 147,Fuel,5541,low,US,55
+M1148,Urban Jewellery 148,Jewellery,5944,high,GB,900
+M1149,Urban Travel 149,Travel,4722,medium,US,600
+M1150,Urban Fuel 150,Fuel,5541,low,GB,55
+M1151,Swift Pharmacy 151,Pharmacy,5912,low,GB,30
+M1152,Prime Fashion 152,Fashion,5651,medium,IN,90
+M1153,Blue Fuel 153,Fuel,5541,low,FR,55
+M1154,Swift Grocery 154,Grocery,5411,low,US,45
+M1155,Prime Grocery 155,Grocery,5411,low,IN,45
+M1156,Urban Digital 156,Digital goods,5815,high,US,15
+M1157,Nova Restaurants 157,Restaurants,5812,low,DE,35
+M1158,Nova Restaurants 158,Restaurants,5812,low,BR,35
+M1159,Golden Travel 159,Travel,4722,medium,FR,600
+M1160,Blue Pharmacy 160,Pharmacy,5912,low,BR,30
+M1161,Nova Fashion 161,Fashion,5651,medium,IN,90
+M1162,Swift Gaming 162,Gaming,7995,high,US,60
+M1163,Nova Pharmacy 163,Pharmacy,5912,low,IN,30
+M1164,Nova Electronics 164,Electronics,5732,high,BR,280
+M1165,Swift Gaming 165,Gaming,7995,high,BR,60
+M1166,Prime Digital 166,Digital goods,5815,high,AE,15
+M1167,Swift Gaming 167,Gaming,7995,high,GB,60
+M1168,Swift Electronics 168,Electronics,5732,high,FR,280
+M1169,Swift Restaurants 169,Restaurants,5812,low,US,35
+M1170,Prime Fuel 170,Fuel,5541,low,FR,55
+M1171,Urban Fashion 171,Fashion,5651,medium,US,90
+M1172,Swift Pharmacy 172,Pharmacy,5912,low,SG,30
+M1173,Golden Electronics 173,Electronics,5732,high,GB,280
+M1174,Nova Grocery 174,Grocery,5411,low,US,45
+M1175,Prime Digital 175,Digital goods,5815,high,AE,15
+M1176,Golden Restaurants 176,Restaurants,5812,low,FR,35
+M1177,Golden Digital 177,Digital goods,5815,high,DE,15
+M1178,Urban Electronics 178,Electronics,5732,high,SG,280
+M1179,Nova Restaurants 179,Restaurants,5812,low,US,35
+M1180,Nova Gaming 180,Gaming,7995,high,DE,60
+M1181,Swift Jewellery 181,Jewellery,5944,high,US,900
+M1182,Swift Restaurants 182,Restaurants,5812,low,US,35
+M1183,Blue Travel 183,Travel,4722,medium,AE,600
+M1184,Golden Gaming 184,Gaming,7995,high,US,60
+M1185,Blue Jewellery 185,Jewellery,5944,high,US,900
+M1186,Urban Digital 186,Digital goods,5815,high,GB,15
+M1187,Swift Pharmacy 187,Pharmacy,5912,low,GB,30
+M1188,Golden Gaming 188,Gaming,7995,high,GB,60
+M1189,Swift Grocery 189,Grocery,5411,low,BR,45
+M1190,Golden Fashion 190,Fashion,5651,medium,DE,90
+M1191,Swift Digital 191,Digital goods,5815,high,GB,15
+M1192,Nova Gaming 192,Gaming,7995,high,US,60
+M1193,Blue Grocery 193,Grocery,5411,low,GB,45
+M1194,Swift Fashion 194,Fashion,5651,medium,IN,90
+M1195,Prime Pharmacy 195,Pharmacy,5912,low,IN,30
+M1196,Blue Travel 196,Travel,4722,medium,US,600
+M1197,Urban Fuel 197,Fuel,5541,low,SG,55
+M1198,Nova Fuel 198,Fuel,5541,low,BR,55
+M1199,Swift Digital 199,Digital goods,5815,high,FR,15
+M1200,Swift Fashion 200,Fashion,5651,medium,US,90
+M1201,Prime Restaurants 201,Restaurants,5812,low,SG,35
+M1202,Prime Jewellery 202,Jewellery,5944,high,US,900
+M1203,Prime Gaming 203,Gaming,7995,high,US,60
+M1204,Golden Travel 204,Travel,4722,medium,GB,600
+M1205,Nova Fashion 205,Fashion,5651,medium,IN,90
+M1206,Urban Restaurants 206,Restaurants,5812,low,GB,35
+M1207,Urban Electronics 207,Electronics,5732,high,FR,280
+M1208,Nova Gaming 208,Gaming,7995,high,US,60
+M1209,Prime Restaurants 209,Restaurants,5812,low,FR,35
+M1210,Blue Jewellery 210,Jewellery,5944,high,GB,900
+M1211,Blue Electronics 211,Electronics,5732,high,IN,280
+M1212,Prime Restaurants 212,Restaurants,5812,low,US,35
+M1213,Nova Digital 213,Digital goods,5815,high,DE,15
+M1214,Nova Fashion 214,Fashion,5651,medium,NL,90
+M1215,Golden Restaurants 215,Restaurants,5812,low,IN,35
+M1216,Golden Restaurants 216,Restaurants,5812,low,DE,35
+M1217,Swift Grocery 217,Grocery,5411,low,GB,45
+M1218,Swift Fashion 218,Fashion,5651,medium,DE,90
+M1219,Nova Jewellery 219,Jewellery,5944,high,DE,900
+M1220,Urban Grocery 220,Grocery,5411,low,GB,45
+M1221,Urban Fashion 221,Fashion,5651,medium,US,90
+M1222,Nova Gaming 222,Gaming,7995,high,GB,60
+M1223,Prime Travel 223,Travel,4722,medium,DE,600
+M1224,Golden Pharmacy 224,Pharmacy,5912,low,AE,30
+M1225,Swift Travel 225,Travel,4722,medium,US,600
+M1226,Swift Gaming 226,Gaming,7995,high,US,60
+M1227,Urban Fashion 227,Fashion,5651,medium,FR,90
+M1228,Golden Grocery 228,Grocery,5411,low,BR,45
+M1229,Golden Fashion 229,Fashion,5651,medium,US,90
+M1230,Swift Digital 230,Digital goods,5815,high,US,15
+M1231,Prime Fashion 231,Fashion,5651,medium,FR,90
+M1232,Blue Electronics 232,Electronics,5732,high,US,280
+M1233,Swift Jewellery 233,Jewellery,5944,high,US,900
+M1234,Blue Gaming 234,Gaming,7995,high,FR,60
+M1235,Blue Gaming 235,Gaming,7995,high,GB,60
+M1236,Prime Electronics 236,Electronics,5732,high,BR,280
+M1237,Prime Pharmacy 237,Pharmacy,5912,low,US,30
+M1238,Urban Jewellery 238,Jewellery,5944,high,US,900
+M1239,Golden Jewellery 239,Jewellery,5944,high,IN,900
+M1240,Prime Gaming 240,Gaming,7995,high,IN,60
+M1241,Swift Pharmacy 241,Pharmacy,5912,low,SG,30
+M1242,Swift Travel 242,Travel,4722,medium,FR,600
+M1243,Prime Jewellery 243,Jewellery,5944,high,US,900
+M1244,Prime Pharmacy 244,Pharmacy,5912,low,IN,30
+M1245,Golden Travel 245,Travel,4722,medium,US,600
+M1246,Swift Gaming 246,Gaming,7995,high,IN,60
+M1247,Swift Travel 247,Travel,4722,medium,FR,600
+M1248,Golden Electronics 248,Electronics,5732,high,DE,280
+M1249,Blue Electronics 249,Electronics,5732,high,BR,280
+M1250,Prime Grocery 250,Grocery,5411,low,US,45
+M1251,Blue Fashion 251,Fashion,5651,medium,US,90
+M1252,Prime Restaurants 252,Restaurants,5812,low,US,35
+M1253,Golden Restaurants 253,Restaurants,5812,low,FR,35
+M1254,Golden Fuel 254,Fuel,5541,low,DE,55
+M1255,Prime Digital 255,Digital goods,5815,high,DE,15
+M1256,Urban Electronics 256,Electronics,5732,high,GB,280
+M1257,Blue Fuel 257,Fuel,5541,low,SG,55
+M1258,Nova Restaurants 258,Restaurants,5812,low,DE,35
+M1259,Golden Electronics 259,Electronics,5732,high,DE,280
+M1260,Swift Travel 260,Travel,4722,medium,GB,600
+M1261,Nova Digital 261,Digital goods,5815,high,US,15
+M1262,Golden Digital 262,Digital goods,5815,high,US,15
+M1263,Prime Fuel 263,Fuel,5541,low,GB,55
+M1264,Prime Gaming 264,Gaming,7995,high,US,60
+M1265,Urban Restaurants 265,Restaurants,5812,low,DE,35
+M1266,Golden Gaming 266,Gaming,7995,high,IN,60
+M1267,Blue Jewellery 267,Jewellery,5944,high,US,900
+M1268,Golden Restaurants 268,Restaurants,5812,low,GB,35
+M1269,Prime Gaming 269,Gaming,7995,high,US,60
+M1270,Golden Jewellery 270,Jewellery,5944,high,FR,900
+M1271,Swift Digital 271,Digital goods,5815,high,US,15
+M1272,Golden Electronics 272,Electronics,5732,high,GB,280
+M1273,Blue Digital 273,Digital goods,5815,high,GB,15
+M1274,Nova Digital 274,Digital goods,5815,high,FR,15
+M1275,Golden Gaming 275,Gaming,7995,high,AE,60
+M1276,Prime Travel 276,Travel,4722,medium,GB,600
+M1277,Urban Jewellery 277,Jewellery,5944,high,GB,900
+M1278,Prime Pharmacy 278,Pharmacy,5912,low,US,30
+M1279,Golden Digital 279,Digital goods,5815,high,US,15
+M1280,Swift Fashion 280,Fashion,5651,medium,IN,90
+M1281,Urban Gaming 281,Gaming,7995,high,GB,60
+M1282,Nova Pharmacy 282,Pharmacy,5912,low,US,30
+M1283,Blue Gaming 283,Gaming,7995,high,US,60
+M1284,Prime Jewellery 284,Jewellery,5944,high,BR,900
+M1285,Blue Grocery 285,Grocery,5411,low,US,45
+M1286,Prime Pharmacy 286,Pharmacy,5912,low,US,30
+M1287,Urban Grocery 287,Grocery,5411,low,IN,45
+M1288,Prime Restaurants 288,Restaurants,5812,low,IN,35
+M1289,Blue Pharmacy 289,Pharmacy,5912,low,US,30
+M1290,Prime Travel 290,Travel,4722,medium,FR,600
+M1291,Golden Restaurants 291,Restaurants,5812,low,US,35
+M1292,Golden Fuel 292,Fuel,5541,low,US,55
+M1293,Swift Fashion 293,Fashion,5651,medium,US,90
+M1294,Nova Jewellery 294,Jewellery,5944,high,FR,900
+M1295,Urban Digital 295,Digital goods,5815,high,FR,15
+M1296,Prime Digital 296,Digital goods,5815,high,GB,15
+M1297,Nova Fuel 297,Fuel,5541,low,DE,55
+M1298,Blue Restaurants 298,Restaurants,5812,low,FR,35
+M1299,Golden Fashion 299,Fashion,5651,medium,FR,90
+M1300,Urban Digital 300,Digital goods,5815,high,BR,15
+M1301,Nova Restaurants 301,Restaurants,5812,low,BR,35
+M1302,Golden Grocery 302,Grocery,5411,low,DE,45
+M1303,Urban Grocery 303,Grocery,5411,low,SG,45
+M1304,Swift Fashion 304,Fashion,5651,medium,AE,90
+M1305,Urban Fuel 305,Fuel,5541,low,NL,55
+M1306,Urban Fuel 306,Fuel,5541,low,GB,55
+M1307,Prime Fashion 307,Fashion,5651,medium,DE,90
+M1308,Golden Grocery 308,Grocery,5411,low,DE,45
+M1309,Swift Restaurants 309,Restaurants,5812,low,GB,35
+M1310,Urban Fuel 310,Fuel,5541,low,AE,55
+M1311,Blue Grocery 311,Grocery,5411,low,IN,45
+M1312,Swift Digital 312,Digital goods,5815,high,US,15
+M1313,Swift Digital 313,Digital goods,5815,high,US,15
+M1314,Nova Gaming 314,Gaming,7995,high,FR,60
+M1315,Swift Pharmacy 315,Pharmacy,5912,low,US,30
+M1316,Prime Travel 316,Travel,4722,medium,GB,600
+M1317,Nova Pharmacy 317,Pharmacy,5912,low,NL,30
+M1318,Urban Jewellery 318,Jewellery,5944,high,BR,900
+M1319,Prime Fashion 319,Fashion,5651,medium,AE,90
+M1320,Blue Pharmacy 320,Pharmacy,5912,low,FR,30
+M1321,Urban Jewellery 321,Jewellery,5944,high,BR,900
+M1322,Swift Grocery 322,Grocery,5411,low,US,45
+M1323,Nova Fashion 323,Fashion,5651,medium,NL,90
+M1324,Blue Travel 324,Travel,4722,medium,SG,600
+M1325,Urban Electronics 325,Electronics,5732,high,BR,280
+M1326,Swift Digital 326,Digital goods,5815,high,DE,15
+M1327,Swift Fashion 327,Fashion,5651,medium,IN,90
+M1328,Prime Fashion 328,Fashion,5651,medium,US,90
+M1329,Nova Fuel 329,Fuel,5541,low,US,55
+M1330,Nova Fuel 330,Fuel,5541,low,IN,55
+M1331,Blue Travel 331,Travel,4722,medium,DE,600
+M1332,Swift Fuel 332,Fuel,5541,low,IN,55
+M1333,Swift Grocery 333,Grocery,5411,low,US,45
+M1334,Prime Fuel 334,Fuel,5541,low,US,55
+M1335,Blue Gaming 335,Gaming,7995,high,FR,60
+M1336,Blue Jewellery 336,Jewellery,5944,high,IN,900
+M1337,Nova Gaming 337,Gaming,7995,high,DE,60
+M1338,Swift Travel 338,Travel,4722,medium,US,600
+M1339,Golden Fashion 339,Fashion,5651,medium,US,90
+M1340,Urban Restaurants 340,Restaurants,5812,low,SG,35
+M1341,Urban Electronics 341,Electronics,5732,high,US,280
+M1342,Prime Pharmacy 342,Pharmacy,5912,low,DE,30
+M1343,Blue Digital 343,Digital goods,5815,high,GB,15
+M1344,Urban Pharmacy 344,Pharmacy,5912,low,GB,30
+M1345,Golden Restaurants 345,Restaurants,5812,low,GB,35
+M1346,Urban Fuel 346,Fuel,5541,low,US,55
+M1347,Blue Jewellery 347,Jewellery,5944,high,FR,900
+M1348,Urban Jewellery 348,Jewellery,5944,high,US,900
+M1349,Nova Jewellery 349,Jewellery,5944,high,US,900
+M1350,Blue Restaurants 350,Restaurants,5812,low,DE,35
+M1351,Swift Electronics 351,Electronics,5732,high,AE,280
+M1352,Nova Travel 352,Travel,4722,medium,IN,600
+M1353,Urban Travel 353,Travel,4722,medium,NL,600
+M1354,Prime Pharmacy 354,Pharmacy,5912,low,IN,30
+M1355,Golden Electronics 355,Electronics,5732,high,US,280
+M1356,Prime Restaurants 356,Restaurants,5812,low,GB,35
+M1357,Golden Gaming 357,Gaming,7995,high,DE,60
+M1358,Urban Digital 358,Digital goods,5815,high,DE,15
+M1359,Nova Restaurants 359,Restaurants,5812,low,US,35
+M1360,Golden Restaurants 360,Restaurants,5812,low,US,35
+M1361,Urban Fuel 361,Fuel,5541,low,US,55
+M1362,Nova Grocery 362,Grocery,5411,low,SG,45
+M1363,Blue Restaurants 363,Restaurants,5812,low,US,35
+M1364,Urban Fuel 364,Fuel,5541,low,NL,55
+M1365,Prime Fashion 365,Fashion,5651,medium,FR,90
+M1366,Swift Fashion 366,Fashion,5651,medium,AE,90
+M1367,Golden Electronics 367,Electronics,5732,high,FR,280
+M1368,Urban Fashion 368,Fashion,5651,medium,DE,90
+M1369,Urban Gaming 369,Gaming,7995,high,US,60
+M1370,Swift Gaming 370,Gaming,7995,high,IN,60
+M1371,Prime Gaming 371,Gaming,7995,high,DE,60
+M1372,Prime Digital 372,Digital goods,5815,high,US,15
+M1373,Urban Jewellery 373,Jewellery,5944,high,US,900
+M1374,Prime Electronics 374,Electronics,5732,high,DE,280
+M1375,Swift Restaurants 375,Restaurants,5812,low,IN,35
+M1376,Prime Travel 376,Travel,4722,medium,FR,600
+M1377,Nova Pharmacy 377,Pharmacy,5912,low,US,30
+M1378,Nova Pharmacy 378,Pharmacy,5912,low,DE,30
+M1379,Nova Electronics 379,Electronics,5732,high,NL,280
+M1380,Blue Electronics 380,Electronics,5732,high,IN,280
+M1381,Swift Electronics 381,Electronics,5732,high,FR,280
+M1382,Urban Electronics 382,Electronics,5732,high,DE,280
+M1383,Prime Digital 383,Digital goods,5815,high,GB,15
+M1384,Blue Travel 384,Travel,4722,medium,DE,600
+M1385,Swift Jewellery 385,Jewellery,5944,high,NL,900
+M1386,Nova Electronics 386,Electronics,5732,high,AE,280
+M1387,Nova Pharmacy 387,Pharmacy,5912,low,IN,30
+M1388,Golden Travel 388,Travel,4722,medium,US,600
+M1389,Blue Digital 389,Digital goods,5815,high,IN,15
+M1390,Prime Grocery 390,Grocery,5411,low,US,45
+M1391,Prime Electronics 391,Electronics,5732,high,FR,280
+M1392,Nova Fuel 392,Fuel,5541,low,US,55
+M1393,Urban Restaurants 393,Restaurants,5812,low,DE,35
+M1394,Golden Fuel 394,Fuel,5541,low,SG,55
+M1395,Golden Fuel 395,Fuel,5541,low,GB,55
+M1396,Golden Fashion 396,Fashion,5651,medium,IN,90
+M1397,Urban Grocery 397,Grocery,5411,low,US,45
+M1398,Nova Jewellery 398,Jewellery,5944,high,US,900
+M1399,Urban Fashion 399,Fashion,5651,medium,US,90

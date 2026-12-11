@@ -1,0 +1,103 @@
+name: ci
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  unit-tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-java@v5
+        with: {distribution: temurin, java-version: "17"}
+      - uses: actions/setup-python@v6
+        with: {python-version: "3.12", cache: pip}
+      - run: pip install -r requirements-dev.txt
+      - run: pytest -q
+
+  terraform:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: terraform/envs/dev
+    steps:
+      - uses: actions/checkout@v5
+      - uses: hashicorp/setup-terraform@v3
+      - run: terraform fmt -check -recursive ../..
+      - run: terraform init -backend=false -input=false
+      - run: terraform validate
+
+  end-to-end:
+    # Real Kafka broker + Spark Structured Streaming + Delta Lake, then assertions on the lake.
+    needs: unit-tests
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    services:
+      kafka:
+        image: apache/kafka:3.9.1
+        ports: ["9092:9092"]
+        env:
+          KAFKA_NODE_ID: 1
+          KAFKA_PROCESS_ROLES: broker,controller
+          KAFKA_LISTENERS: PLAINTEXT://:9092,CONTROLLER://:9093
+          KAFKA_ADVERTISED_LISTENERS: PLAINTEXT://localhost:9092
+          KAFKA_CONTROLLER_LISTENER_NAMES: CONTROLLER
+          KAFKA_LISTENER_SECURITY_PROTOCOL_MAP: PLAINTEXT:PLAINTEXT,CONTROLLER:PLAINTEXT
+          KAFKA_CONTROLLER_QUORUM_VOTERS: 1@localhost:9093
+          KAFKA_OFFSETS_TOPIC_REPLICATION_FACTOR: 1
+          KAFKA_NUM_PARTITIONS: 6
+          KAFKA_AUTO_CREATE_TOPICS_ENABLE: "true"
+        options: >-
+          --health-cmd "/opt/kafka/bin/kafka-topics.sh --bootstrap-server localhost:9092 --list"
+          --health-interval 5s --health-retries 30
+    env:
+      KAFKA_BOOTSTRAP: localhost:9092
+      LAKE_PATH: ${{ github.workspace }}/lake
+      CHECKPOINT_PATH: ${{ github.workspace }}/lake/_checkpoints
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-java@v5
+        with: {distribution: temurin, java-version: "17"}
+      - uses: actions/setup-python@v6
+        with: {python-version: "3.12", cache: pip}
+      - run: pip install -r requirements.txt
+      - name: Cache Spark packages (Delta, Kafka connector)
+        uses: actions/cache@v4
+        with:
+          path: ~/.ivy2
+          key: ivy-${{ hashFiles('lakehouse/config.py') }}
+      - name: Produce 40,000 payment events to Kafka
+        run: python -m producer.simulator --events 40000 --rate 0
+      - name: Run all streaming layers (availableNow)
+        run: python -m lakehouse.jobs.pipeline run --available-now
+      - name: Replay check - rerun is a no-op (checkpoints give exactly-once)
+        run: |
+          python -m lakehouse.jobs.pipeline run --available-now
+      - name: Delta maintenance (OPTIMIZE / Z-ORDER / VACUUM)
+        run: python -m lakehouse.jobs.pipeline maintain
+      - name: Assertions, rule scores and dashboard snapshot
+        run: python -m lakehouse.jobs.report --assert --snapshot snapshot | tee run.txt
+      - uses: actions/upload-artifact@v4
+        with:
+          name: run-summary
+          path: |
+            run.txt
+            snapshot/run_summary.json
+      - name: Commit the gold snapshot for the dashboard
+        if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add snapshot
+          git diff --cached --quiet || git commit -m "data: refresh gold snapshot [skip ci]"
+          git pull --rebase && git push

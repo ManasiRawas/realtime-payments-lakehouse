@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+lake/
+spark-warehouse/
+metastore_db/
+derby.log
+.terraform/
+*.tfstate*
+terraform.tfvars
+.venv/
+.streamlit/secrets.toml
